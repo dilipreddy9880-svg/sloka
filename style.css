@@ -6,4 +6,7 @@ a{color:#F2C14E}
 h1{font-size:30px;line-height:1.25;margin:0 0 8px}
 h2{font-size:21px;margin:32px 0 8px;color:#F2C14E}
 li{margin:4px 0}
+.brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.brand img{border-radius:8px}
+.hero{border-radius:26px;display:block;margin:8px 0 16px}
 p,li{color:#F4FBF8}
